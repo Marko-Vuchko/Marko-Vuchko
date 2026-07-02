@@ -66,16 +66,6 @@ Explore all repositories on my [**GitHub profile**](https://github.com/Marko-Vuc
 
 ---
 
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Marko-Vuchko&show_icons=true&theme=default&hide_border=true&count_private=false" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marko-Vuchko&layout=compact&theme=default&hide_border=true&langs_count=6" alt="Top Languages" height="165" />
-
-</div>
-
----
 
 ## Let's Connect
 
