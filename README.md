@@ -2,13 +2,13 @@
 
 # Marko Vučković
 
-### Data Analyst & Python Developer
+### Founder & Lead Engineer @ Fluxis Labs | Python & Automation Specialist
 
-I build reproducible analytics pipelines, machine learning models, and interactive data solutions that turn raw data into business decisions.
+I build hyper-fast digital experiences, intelligent automation pipelines, and data-driven solutions that scale.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://marko-vuchko.github.io/portfolio/)
+[![Fluxis Labs](https://img.shields.io/badge/Studio-Fluxis_Labs-00FF66?style=for-the-badge&logo=probot&logoColor=black)](#-featured-projects--studios)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/markovu%C4%8Dkovi%C4%87/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:markovucko12@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fluxislabs@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Marko-Vuchko)
 
 </div>
@@ -17,24 +17,24 @@ I build reproducible analytics pipelines, machine learning models, and interacti
 
 ## About Me
 
-Data analyst and developer focused on the full analytics workflow: **SQL extraction → Python/R processing → visualization → actionable insights**.
+I am a developer and automation engineer focused on building high-performance web systems and eliminating repetitive tasks through intelligent software. 
 
-I design portfolio-grade projects with clean repository structure, documented methodology, reproducible scripts, and production-style ML pipelines. My work spans exploratory analysis, predictive modeling, and database-driven reporting.
+As the founder of **Fluxis Labs**, I design premium, high-velocity frontend interfaces and custom Python automation pipelines, data scrapers, and workflows engineered for speed. My background bridges the gap between complex data processing (SQL/Python) and modern, fluid user experiences.
 
-**Currently focused on:** scalable data workflows, model deployment patterns, and portfolio projects that demonstrate end-to-end analytical thinking.
+**Currently focused on:** Next.js architecture, Tailwind v4, autonomous cloud scraping, and engineering scalable web solutions for global clients.
 
 ---
 
-## Featured Projects
+## Featured Projects & Studios
 
-| Project | Focus | Highlights |
+| Project / Studio | Focus | Highlights |
 |---------|-------|------------|
+| ⚡ **Fluxis Labs** | Digital Production Studio | Next-gen frontend development and production-grade Python automation. *(Official repository coming soon with the launch of our new platform)* |
 | [**telco-subscription-analytics**](https://github.com/Marko-Vuchko/telco-subscription-analytics) | Telecom EDA | Python, R, and Jupyter implementations of the same analytics pipeline |
 | [**product-review-sentiment-analysis**](https://github.com/Marko-Vuchko/product-review-sentiment-analysis) | NLP / ML | End-to-end sentiment classification with scikit-learn (~93% accuracy) |
 | [**ml-category-prediction**](https://github.com/Marko-Vuchko/ml-category-prediction) | Text classification | TF-IDF + Linear SVM product category model (~96% accuracy) |
 | [**netflix-streaming-platform-analysis**](https://github.com/Marko-Vuchko/netflix-streaming-platform-analysis) | Streaming analytics | Interactive EDA with Plotly and catalog trend analysis |
 | [**movie-database**](https://github.com/Marko-Vuchko/movie-database) | SQL + Python | MySQL-driven industry analysis with visual reporting |
-| [**Portfolio Website**](https://marko-vuchko.github.io/portfolio/) | Personal brand | Live portfolio showcasing projects, skills, and contact |
 
 Explore all repositories on my [**GitHub profile**](https://github.com/Marko-Vuchko?tab=repositories).
 
@@ -74,3 +74,4 @@ Open to **freelance projects**, **data consulting**, and **full-time opportuniti
 - **Portfolio:** [marko-vuchko.github.io/portfolio](https://marko-vuchko.github.io/portfolio/)
 - **LinkedIn:** [linkedin.com/in/markovučković](https://www.linkedin.com/in/markovu%C4%8Dkovi%C4%87/)
 - **Email:** [markovucko12@gmail.com](mailto:markovucko12@gmail.com)
+- **Business Email:** [fluxislabs@gmail.com](mailto:fluxislabs@gmail.com)
