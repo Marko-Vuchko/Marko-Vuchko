@@ -75,7 +75,7 @@ Explore all repositories on my [**GitHub profile**](https://github.com/Marko-Vuc
 
 ## Let's Connect
 
-Open to **freelance projects**, **data consulting**, and **full-time opportunities** in data analytics and Python development.
+Open to **client projects** through Fluxis Labs: websites, Python automation and AI video ads.
 
 - **Portfolio:** [marko-vuchko.github.io/portfolio](https://marko-vuchko.github.io/portfolio/)
 - **LinkedIn:** [linkedin.com/in/markovučković](https://www.linkedin.com/in/markovu%C4%8Dkovi%C4%87/)
