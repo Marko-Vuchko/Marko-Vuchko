@@ -4,11 +4,11 @@
 
 ### Founder & Lead Engineer @ Fluxis Labs | Python & Automation Specialist
 
-I build hyper-fast digital experiences, intelligent automation pipelines, and data-driven solutions that scale.
+I build fast websites, Python automation and AI video ads for clients worldwide.
 
-[![Fluxis Labs](https://img.shields.io/badge/Studio-Fluxis_Labs-00FF66?style=for-the-badge&logo=probot&logoColor=black)](#-featured-projects--studios)
+[![Fluxis Labs](https://img.shields.io/badge/Studio-Fluxis_Labs-00FF66?style=for-the-badge&logo=probot&logoColor=black)](https://fluxislabs.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/markovu%C4%8Dkovi%C4%87/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fluxislabs@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge)](mailto:hello@fluxislabs.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Marko-Vuchko)
 
 </div>
@@ -19,7 +19,7 @@ I build hyper-fast digital experiences, intelligent automation pipelines, and da
 
 I am a developer and automation engineer focused on building high-performance web systems and eliminating repetitive tasks through intelligent software. 
 
-As the founder of **Fluxis Labs**, I design premium, high-velocity frontend interfaces and custom Python automation pipelines, data scrapers, and workflows engineered for speed. My background bridges the gap between complex data processing (SQL/Python) and modern, fluid user experiences.
+As the founder of **[Fluxis Labs](https://fluxislabs.com)**, I build fast websites and web apps in Next.js and React, Python automation (scrapers, bots, API integrations, data pipelines) and AI video ads for social media. My background bridges the gap between complex data processing (SQL/Python) and modern, fluid user experiences.
 
 **Currently focused on:** Next.js architecture, Tailwind v4, autonomous cloud scraping, and engineering scalable web solutions for global clients.
 
@@ -29,7 +29,7 @@ As the founder of **Fluxis Labs**, I design premium, high-velocity frontend inte
 
 | Project / Studio | Focus | Highlights |
 |---------|-------|------------|
-| ⚡ **Fluxis Labs** | Digital Production Studio | Next-gen frontend development and production-grade Python automation. *(Official repository coming soon with the launch of our new platform)* |
+| ⚡ [**Fluxis Labs**](https://fluxislabs.com) | Software studio | Websites (Next.js, React), Python automation and AI video ads. Free 15-min intro call at [fluxislabs.com](https://fluxislabs.com) |
 | [**telco-subscription-analytics**](https://github.com/Marko-Vuchko/telco-subscription-analytics) | Telecom EDA | Python, R, and Jupyter implementations of the same analytics pipeline |
 | [**product-review-sentiment-analysis**](https://github.com/Marko-Vuchko/product-review-sentiment-analysis) | NLP / ML | End-to-end sentiment classification with scikit-learn (~93% accuracy) |
 | [**ml-category-prediction**](https://github.com/Marko-Vuchko/ml-category-prediction) | Text classification | TF-IDF + Linear SVM product category model (~96% accuracy) |
@@ -46,6 +46,12 @@ Explore all repositories on my [**GitHub profile**](https://github.com/Marko-Vuc
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+
+**Web**  
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
 
 **Data & Analytics**  
 ![Pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
@@ -74,4 +80,5 @@ Open to **freelance projects**, **data consulting**, and **full-time opportuniti
 - **Portfolio:** [marko-vuchko.github.io/portfolio](https://marko-vuchko.github.io/portfolio/)
 - **LinkedIn:** [linkedin.com/in/markovučković](https://www.linkedin.com/in/markovu%C4%8Dkovi%C4%87/)
 - **Email:** [markovucko12@gmail.com](mailto:markovucko12@gmail.com)
-- **Business Email:** [fluxislabs@gmail.com](mailto:fluxislabs@gmail.com)
+- **Fluxis Labs:** [fluxislabs.com](https://fluxislabs.com)
+- **Business Email:** [hello@fluxislabs.com](mailto:hello@fluxislabs.com)
